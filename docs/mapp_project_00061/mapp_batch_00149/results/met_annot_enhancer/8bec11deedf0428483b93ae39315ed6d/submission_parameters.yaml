@@ -1,0 +1,27 @@
+create_time: 2025-09-14 01:27:14 PDT-0700
+description: FBMN_mapp_batch_00149
+featurefindingtool: MZMINE
+fragment_tolerance: '0.1'
+input_libraries: LIBRARYLOCATION/LC/LIBRARY
+input_raw_spectra: ''
+input_supplemental_edges: ''
+inputfeatures: USERUPLOAD/pmallard/MAPP/mapp_project_00061/mapp_batch_00149/mapp_batch_00149_quant.csv
+inputspectra: USERUPLOAD/pmallard/MAPP/mapp_project_00061/mapp_batch_00149/mapp_batch_00149.mgf
+library_analog_max_shift: '1999'
+library_analog_search: '0'
+library_min_cosine: '0.6'
+library_min_matched_peaks: '6'
+library_topk: '1'
+metadata_filename: USERUPLOAD/pmallard/MAPP/mapp_project_00061/mapp_batch_00149/mapp_batch_00149_metadata.tsv
+networking_max_shift: '1999'
+networking_min_cosine: '0.6'
+networking_min_matched_peaks: '6'
+normalization: None
+pm_tolerance: '0.1'
+precursor_filter: '1'
+task: 8bec11deedf0428483b93ae39315ed6d
+topology_maxcomponent: '100'
+topology_topk: '10'
+window_filter: '1'
+workflow_version: SERVER:2025.06.17;WORKFLOW:2025.08.18
+workflowname: feature_based_molecular_networking_workflow

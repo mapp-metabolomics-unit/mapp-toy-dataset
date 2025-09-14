@@ -1,0 +1,936 @@
+
+ N E X T F L O W   ~  version 24.04.4
+
+Launching `/app/workflows_user/feature_based_molecular_networking_workflow/nf_workflow.nf` [irreverent_brazil] DSL2 - revision: 2405673a1f
+
+WARN: java.net.ConnectException: Connection refused
+[-        ] filesummary                    -
+[-        ] qua…fication_table_reformatted -
+
+[-        ] filesummary                    -
+[-        ] qua…fication_table_reformatted -
+[-        ] filter_spectra                 -
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[-        ] summaryLibrary                 -
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[-        ] createMetadataFile             -
+[-        ] calculateGroupings             -
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              -
+
+executor >  slurm (3)
+[-        ] filesummary                    | 0 of 1
+[-        ] qua…fication_table_reformatted | 0 of 1
+[-        ] filter_spectra                 -
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[7c/99563e] summaryLibrary (9)             | 0 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[-        ] createMetadataFile             | 0 of 1
+[-        ] calculateGroupings             -
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              -
+
+executor >  slurm (12)
+[ba/9a702b] filesummary (1)                | 0 of 1
+[-        ] qua…fication_table_reformatted | 0 of 1
+[-        ] filter_spectra                 -
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[ca/cf6aae] summaryLibrary (12)            | 0 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 0 of 1
+[-        ] calculateGroupings             -
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              -
+
+executor >  slurm (19)
+[ba/9a702b] filesummary (1)                | 0 of 1
+[f0/b27057] qua…tion_table_reformatted (1) | 0 of 1
+[-        ] filter_spectra                 -
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[54/39a9dc] summaryLibrary (10)            | 0 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 0 of 1
+[-        ] calculateGroupings             -
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              -
+
+executor >  slurm (21)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 0 of 1
+[-        ] filter_spectra                 -
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[7a/4935f3] summaryLibrary (17)            | 2 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 0 of 1
+[-        ] calculateGroupings             -
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              -
+
+executor >  slurm (26)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[-        ] filter_spectra                 | 0 of 1
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[0f/893d8f] summaryLibrary (23)            | 15 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[-        ] calculateGroupings             | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              | 0 of 1
+
+executor >  slurm (33)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[-        ] filter_spectra                 | 0 of 1
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[4d/1ec299] summaryLibrary (29)            | 15 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[-        ] calculateGroupings             | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[-        ] createTallRawData              | 0 of 1
+
+executor >  slurm (37)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 0 of 1
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[7e/0b0b2d] summaryLibrary (30)            | 15 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 0 of 1
+
+executor >  slurm (39)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[-        ] librarySearchData              -
+[-        ] librarymergeResults            -
+[33/510868] summaryLibrary (33)            | 17 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       -
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (39)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[-        ] librarySearchData              | 0 of 73
+[-        ] librarymergeResults            -
+[33/510868] summaryLibrary (33)            | 17 of 73
+[-        ] librarygetGNPSAnnotations      -
+[-        ] networkingGNPSPrepParams       | 0 of 1
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (41)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[0f/4a18f7] librarySearchData (7)          | 0 of 73
+[-        ] librarymergeResults            -
+[33/510868] summaryLibrary (33)            | 17 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 0 of 1
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (48)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[f1/8c6632] librarySearchData (6)          | 0 of 73
+[-        ] librarymergeResults            -
+[33/510868] summaryLibrary (33)            | 17 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 0 of 1
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (56)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2b/5d1938] librarySearchData (2)          | 0 of 73
+[-        ] librarymergeResults            -
+[33/510868] summaryLibrary (33)            | 17 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 0 of 1
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (56)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2b/5d1938] librarySearchData (2)          | 0 of 73
+[-        ] librarymergeResults            -
+[34/5bd564] summaryLibrary (15)            | 18 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 0 of 1
+[-        ] calculatePairs                 -
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (63)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2b/5d1938] librarySearchData (2)          | 0 of 73
+[-        ] librarymergeResults            -
+[42/588bfb] summaryLibrary (40)            | 31 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[-        ] calculatePairs                 | 0 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (70)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2b/5d1938] librarySearchData (2)          | 0 of 73
+[-        ] librarymergeResults            -
+[26/f9af18] summaryLibrary (46)            | 31 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[-        ] calculatePairs                 | 0 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (73)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2b/5d1938] librarySearchData (2)          | 0 of 73
+[-        ] librarymergeResults            -
+[26/f9af18] summaryLibrary (46)            | 31 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 0 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 0 of 1
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (77)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2b/5d1938] librarySearchData (2)          | 10 of 73
+[-        ] librarymergeResults            -
+[74/be0f35] summaryLibrary (51)            | 42 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dd/9b8957] calculatePairs (3)             | 1 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (85)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[0b/f3e605] librarySearchData (9)          | 10 of 73
+[-        ] librarymergeResults            -
+[98/de5472] summaryLibrary (58)            | 42 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dd/9b8957] calculatePairs (3)             | 1 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (92)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[ab/6f591c] librarySearchData (24)         | 10 of 73
+[-        ] librarymergeResults            -
+[98/de5472] summaryLibrary (58)            | 42 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dd/9b8957] calculatePairs (3)             | 1 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (94)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[f7/507406] librarySearchData (28)         | 10 of 73
+[-        ] librarymergeResults            -
+[98/de5472] summaryLibrary (58)            | 42 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dd/9b8957] calculatePairs (3)             | 1 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (96)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[f7/507406] librarySearchData (28)         | 10 of 73
+[-        ] librarymergeResults            -
+[57/bb11ee] summaryLibrary (60)            | 44 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[35/2d4580] calculatePairs (2)             | 2 of 3
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (101)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[15/9e6ce7] librarySearchData (29)         | 18 of 73
+[-        ] librarymergeResults            -
+[47/216752] summaryLibrary (59)            | 59 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[-        ] filterNetwork                  -
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (109)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[4a/c5a504] librarySearchData (34)         | 18 of 73
+[-        ] librarymergeResults            -
+[c3/4bb3b9] summaryLibrary (63)            | 59 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 0 of 1
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (118)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[4a/c5a504] librarySearchData (34)         | 18 of 73
+[-        ] librarymergeResults            -
+[a2/ed659e] summaryLibrary (73)            | 59 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 0 of 1
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (119)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[4a/d70b5d] librarySearchData (35)         | 19 of 73
+[-        ] librarymergeResults            -
+[33/510868] summaryLibrary (33)            | 60 of 73
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 0 of 1
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (125)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[8c/a72718] librarySearchData (40)         | 25 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (130)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[e1/8016b7] librarySearchData (45)         | 30 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (130)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[9d/18aefc] librarySearchData (42)         | 34 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (134)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[57/16f8a8] librarySearchData (49)         | 34 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (135)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[77/79fd2e] librarySearchData (51)         | 37 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (137)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[0f/4efa60] librarySearchData (54)         | 37 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (138)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[8d/f85383] librarySearchData (56)         | 43 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (143)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[2c/2c395c] librarySearchData (58)         | 43 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (144)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[44/8ab9e4] librarySearchData (61)         | 47 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (147)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[e9/d23f2e] librarySearchData (63)         | 47 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (149)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[68/ead2a1] librarySearchData (64)         | 53 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (153)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[8e/cbbc80] librarySearchData (67)         | 53 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (155)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[a2/23b936] librarySearchData (71)         | 61 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (157)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[6f/a1abfa] librarySearchData (73)         | 61 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (157)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[3c/63cb50] librarySearchData (72)         | 64 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (157)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[e1/8016b7] librarySearchData (45)         | 68 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (157)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[d9/2bbeb5] librarySearchData (55)         | 71 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+
+executor >  slurm (157)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[49/12ec61] librarySearchData (5)          | 72 of 73
+[-        ] librarymergeResults            -
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+
+executor >  slurm (157)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[-        ] librarymergeResults            | 0 of 1
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (158)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 0 of 1
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[-        ] librarygetGNPSAnnotations      -
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (159)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 0 of 1
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (159)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 0 of 1
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[-        ] enrichClusterSummary           -
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (160)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 1 of 1 ✔
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[55/eaed9d] enrichClusterSummary (1)       | 0 of 1
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+
+executor >  slurm (160)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 1 of 1 ✔
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[55/eaed9d] enrichClusterSummary (1)       | 0 of 1 ✔
+[-        ] createNetworkGraphML           -
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+
+executor >  slurm (161)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 1 of 1 ✔
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[55/eaed9d] enrichClusterSummary (1)       | 1 of 1 ✔
+[f9/5e700b] createNetworkGraphML (1)       | 0 of 1
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+
+executor >  slurm (161)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 1 of 1 ✔
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[55/eaed9d] enrichClusterSummary (1)       | 1 of 1 ✔
+[f9/5e700b] createNetworkGraphML (1)       | 1 of 1 ✔
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+
+executor >  slurm (161)
+[ba/9a702b] filesummary (1)                | 1 of 1 ✔
+[f0/b27057] qua…tion_table_reformatted (1) | 1 of 1 ✔
+[70/b3ee01] filter_spectra (1)             | 1 of 1 ✔
+[af/70b252] librarySearchData (33)         | 73 of 73 ✔
+[b6/e1682a] librarymergeResults            | 1 of 1 ✔
+[b3/cea495] summaryLibrary (66)            | 73 of 73 ✔
+[b2/ee85f5] librarygetGNPSAnnotations (1)  | 1 of 1 ✔
+[23/7d061c] networkingGNPSPrepParams (1)   | 1 of 1 ✔
+[dc/63c40d] calculatePairs (1)             | 3 of 3 ✔
+[30/be62f8] filterNetwork (1)              | 1 of 1 ✔
+[44/eae1b8] createMetadataFile             | 1 of 1 ✔
+[37/019287] calculateGroupings (1)         | 1 of 1 ✔
+[55/eaed9d] enrichClusterSummary (1)       | 1 of 1 ✔
+[f9/5e700b] createNetworkGraphML (1)       | 1 of 1 ✔
+[3d/066ffa] createTallRawData (1)          | 1 of 1 ✔
+WARN: java.net.ConnectException: Connection refused
+Completed at: 14-Sep-2025 08:33:50
+Duration    : 6m 32s
+CPU hours   : 0.4
+Succeeded   : 161
+
+
