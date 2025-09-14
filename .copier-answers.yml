@@ -1,7 +1,8 @@
-_commit: 0.0.92
+_commit: 0.2.1
 _src_path: gh:mapp-metabolomics-unit/mapp-repo-copier-template
 common_filename_pattern: '*171103_PMA_TK_*.mzML'
 email: pierre-marie.allard@unifr.ch
+gap_filling: true
 git_repo_path: /home/allardpm/git_repos/mapp-metabolomics-unit
 github_username: mapp-metabolomics-unit
 gnps_job_id: ''
@@ -10,6 +11,7 @@ mapp_batch: mapp_batch_00149
 mapp_batch_description: Untargeted metabolomics toy dataset for MAPP. Pseudomonas
     aeruginosa pos mode
 mapp_project: mapp_project_00061
+noise_level: 500000.0
 repository_name: mapp-toy-dataset
 target_variable: source_taxon
 recorded_setup: true
