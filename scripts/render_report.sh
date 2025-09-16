@@ -174,3 +174,5 @@ env QUARTO_PYTHON="$python_bin" \
 
 mkdir -p "$output_dir"
 rsync -a --delete "$staging_dir"/ "$output_dir"/
+
+rm -rf "$staging_dir"
