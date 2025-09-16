@@ -112,9 +112,9 @@ def link_label(rel_path: str | pathlib.Path | None, label: str | None = None) ->
 ```
 
 ```{python}
-print(f"# {report_title_value}\n")
+emit_markdown(f"# {report_title_value}")
 if report_subtitle_value:
-    print(f"_{report_subtitle_value}_\n")
+    emit_markdown(f"_{report_subtitle_value}_")
 ```
 
 {{< include templates/overview.qmd >}}

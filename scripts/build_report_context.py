@@ -331,8 +331,14 @@ def pick_stats_run(project_dir: Path) -> Optional[Path]:
     return sorted(subdirs)[-1]
 
 
-def summarise_stats(project_dir: Path, base_dir: Path) -> Dict:
-    run_dir = pick_stats_run(project_dir)
+def summarise_stats(project_dir: Path, base_dir: Path, preferred_job_id: Optional[str] = None) -> Dict:
+    run_dir: Optional[Path] = None
+    if preferred_job_id:
+        candidate = project_dir / "results" / "stats" / preferred_job_id
+        if candidate.exists():
+            run_dir = candidate
+    if run_dir is None:
+        run_dir = pick_stats_run(project_dir)
     if not run_dir:
         return {}
     data: Dict[str, object] = {}
@@ -485,14 +491,15 @@ def main() -> None:
         except Exception:  # pylint: disable=broad-except
             pass
 
-    if answers.get("mapp_batch_description") and not project_info.get("description"):
+    if answers.get("mapp_batch_description"):
         project_info["description"] = answers["mapp_batch_description"]
 
     context["project"] = project_info
     context["metadata"] = summarise_metadata(project_dir, base_dir)
     context["mzmine"] = summarise_mzmine(project_dir, base_dir)
     context["sirius"] = summarise_sirius(project_dir, base_dir, args.top_annotations)
-    context["stats"] = summarise_stats(project_dir, base_dir)
+    preferred_stats_job = answers.get("stats_job_id") or answers.get("recorded_stats_job_id")
+    context["stats"] = summarise_stats(project_dir, base_dir, preferred_stats_job)
     if args.site_base_url:
         context["site"] = {"base_url": args.site_base_url}
 
