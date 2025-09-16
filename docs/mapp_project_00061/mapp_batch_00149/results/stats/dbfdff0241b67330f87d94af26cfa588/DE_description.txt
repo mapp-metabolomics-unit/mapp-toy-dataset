@@ -1,0 +1,7 @@
+A "DatasetExperiment" object
+----------------------------
+name:          mapp_batch_00149 LCMS metabolomics dataset
+description:   Untargeted metabolomics toy dataset for MAPP. Pseudomonas aeruginosa pos mode
+data:          12 rows x 33 columns
+sample_meta:   12 rows x 7 columns
+variable_meta: 33 rows x 166 columns

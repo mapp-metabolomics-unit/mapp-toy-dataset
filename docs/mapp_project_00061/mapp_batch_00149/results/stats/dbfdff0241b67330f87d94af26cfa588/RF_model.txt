@@ -1,0 +1,15 @@
+An rfPermute model
+
+               Type of random forest: classification 
+                     Number of trees: 500 
+No. of variables tried at each split: 5 
+       No. of permutation replicates: 500 
+                          Start time: 2025-09-14 15:29:28 
+                            End time: 2025-09-14 15:29:31 
+                            Run time: 2.98 secs 
+
+        M1 PA14 pct.correct LCI_0.95 UCI_0.95
+M1       6    0         100     54.1      100
+PA14     0    6         100     54.1      100
+Overall NA   NA         100     73.5      100
+

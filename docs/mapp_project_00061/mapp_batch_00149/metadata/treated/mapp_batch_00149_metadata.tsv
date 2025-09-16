@@ -1,24 +1,26 @@
-filename	filepath	source_taxon	sample_type	ATTRIBUTE_condition
-171103_PMA_TK_M1_01.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_01.mzML	Pseudomonas aeruginosa	sample	M1
-171103_PMA_TK_M1_02.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_02.mzML	Pseudomonas aeruginosa	sample	M1
-171103_PMA_TK_M1_03.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_03.mzML	Pseudomonas aeruginosa	sample	M1
-171103_PMA_TK_M1_04.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_04.mzML	Pseudomonas aeruginosa	sample	M1
-171103_PMA_TK_M1_05.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_05.mzML	Pseudomonas aeruginosa	sample	M1
-171103_PMA_TK_M1_06.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_06.mzML	Pseudomonas aeruginosa	sample	M1
-171103_PMA_TK_PA14_01.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_01.mzML	Pseudomonas aeruginosa	sample	PA14
-171103_PMA_TK_PA14_02.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_02.mzML	Pseudomonas aeruginosa	sample	PA14
-171103_PMA_TK_PA14_03.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_03.mzML	Pseudomonas aeruginosa	sample	PA14
-171103_PMA_TK_PA14_04.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_04.mzML	Pseudomonas aeruginosa	sample	PA14
-171103_PMA_TK_PA14_05.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_05.mzML	Pseudomonas aeruginosa	sample	PA14
-171103_PMA_TK_PA14_06.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_06.mzML	Pseudomonas aeruginosa	sample	PA14
-171103_PMA_TK_QC_03.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_03.mzML	ND	QC	QC
-171103_PMA_TK_QC_04.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_04.mzML	ND	QC	QC
-171103_PMA_TK_QC_05.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_05.mzML	ND	QC	QC
-171103_PMA_TK_QC_06.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_06.mzML	ND	QC	QC
-171103_PMA_TK_QC_07.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_07.mzML	ND	QC	QC
-171103_PMA_TK_QC_08.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_08.mzML	ND	QC	QC
-171103_PMA_TK_media_02.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_02.mzML	ND	blank	media
-171103_PMA_TK_media_03.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_03.mzML	ND	blank	media
-171103_PMA_TK_media_04.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_04.mzML	ND	blank	media
-171103_PMA_TK_media_05.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_05.mzML	ND	blank	media
-171103_PMA_TK_media_06.mzML	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_06.mzML	ND	blank	media
+filename	sample_id	filepath	source_taxon	sample_type	ATTRIBUTE_condition
+171103_PMA_TK_M1_01.mzML	M1_01	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_01.mzML	Pseudomonas aeruginosa	sample	M1
+171103_PMA_TK_M1_02.mzML	M1_02	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_02.mzML	Pseudomonas aeruginosa	sample	M1
+171103_PMA_TK_M1_03.mzML	M1_03	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_03.mzML	Pseudomonas aeruginosa	sample	M1
+171103_PMA_TK_M1_04.mzML	M1_04	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_04.mzML	Pseudomonas aeruginosa	sample	M1
+171103_PMA_TK_M1_05.mzML	M1_05	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_05.mzML	Pseudomonas aeruginosa	sample	M1
+171103_PMA_TK_M1_06.mzML	M1_06	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_M1_06.mzML	Pseudomonas aeruginosa	sample	M1
+171103_PMA_TK_PA14_01.mzML	PA14_01	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_01.mzML	Pseudomonas aeruginosa	sample	PA14
+171103_PMA_TK_PA14_02.mzML	PA14_02	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_02.mzML	Pseudomonas aeruginosa	sample	PA14
+171103_PMA_TK_PA14_03.mzML	PA14_03	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_03.mzML	Pseudomonas aeruginosa	sample	PA14
+171103_PMA_TK_PA14_04.mzML	PA14_04	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_04.mzML	Pseudomonas aeruginosa	sample	PA14
+171103_PMA_TK_PA14_05.mzML	PA14_05	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_05.mzML	Pseudomonas aeruginosa	sample	PA14
+171103_PMA_TK_PA14_06.mzML	PA14_06	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_PA14_06.mzML	Pseudomonas aeruginosa	sample	PA14
+171103_PMA_TK_QC_01.mzML	QC_01	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_01.mzML	ND	QC	QC
+171103_PMA_TK_QC_02.mzML	QC_02	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_02.mzML	ND	QC	QC
+171103_PMA_TK_QC_03.mzML	QC_03	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_03.mzML	ND	QC	QC
+171103_PMA_TK_QC_04.mzML	QC_04	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_04.mzML	ND	QC	QC
+171103_PMA_TK_QC_05.mzML	QC_05	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_05.mzML	ND	QC	QC
+171103_PMA_TK_QC_06.mzML	QC_06	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_06.mzML	ND	QC	QC
+171103_PMA_TK_QC_07.mzML	QC_07	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_07.mzML	ND	QC	QC
+171103_PMA_TK_QC_08.mzML	QC_08	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_QC_08.mzML	ND	QC	QC
+171103_PMA_TK_media_02.mzML	media_02	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_02.mzML	ND	blank	media
+171103_PMA_TK_media_03.mzML	media_03	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_03.mzML	ND	blank	media
+171103_PMA_TK_media_04.mzML	media_04	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_04.mzML	ND	blank	media
+171103_PMA_TK_media_05.mzML	media_05	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_05.mzML	ND	blank	media
+171103_PMA_TK_media_06.mzML	media_06	/msdata/mapp_project_00061/mapp_batch_00149/171103_PMA_TK_media_06.mzML	ND	blank	media
