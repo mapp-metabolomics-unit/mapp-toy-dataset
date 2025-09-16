@@ -7,7 +7,7 @@ This folder stores the Quarto project that turns the project artefacts into a dr
 1. From the repository root, create (once) the local Quarto runtime environment with `uv`:
    ```bash
    uv venv .venv
-   uv pip install nbformat nbclient ipykernel pandas pyyaml
+   uv sync
    ```
    Set `QUARTO_PYTHON` to the environment’s interpreter (add the line to your shell profile to persist it):
    ```bash
